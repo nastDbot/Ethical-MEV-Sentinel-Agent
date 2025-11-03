@@ -1,0 +1,46 @@
+ node orchestrator-server.js
+🚀 MEV Orchestrator Dashboard running at http://localhost:3001
+🔗 Connected to Hardhat network
+PS C:\Users\nastD\Workspace\ForkedDipper\Flash-Loan-MEV-Test-Harness> npm install --save-dev @nomicfoundation/hardhat-ethers ethers
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: flash-loan-mev-test-harness@1.0.0
+npm error Found: hardhat@2.26.3
+npm error node_modules/hardhat
+npm error   dev hardhat@"^2.22.3" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error peer hardhat@"^3.0.7" from @nomicfoundation/hardhat-ethers@4.0.2
+npm error node_modules/@nomicfoundation/hardhat-ethers
+npm error   dev @nomicfoundation/hardhat-ethers@"*" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error C:\Users\nastD\AppData\Local\npm-cache\_logs\2025-10-24T06_32_21_083Z-eresolve-report.txt
+npm error A complete log of this run can be found in: C:\Users\nastD\AppData\Local\npm-cache\_logs\2025-10-24T06_32_21_083Z-debug-0.log
+PS C:\Users\nastD\Workspace\ForkedDipper\Flash-Loan-MEV-Test-Harness> npm install --save-dev @nomicfoundation/hardhat-ethers ethers
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: flash-loan-mev-test-harness@1.0.0
+npm error Found: hardhat@2.26.3
+npm error node_modules/hardhat
+npm error   dev hardhat@"^2.22.3" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error node_modules/@nomicfoundation/hardhat-ethers
+npm error   dev @nomicfoundation/hardhat-ethers@"*" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error C:\Users\nastD\AppData\Local\npm-cache\_logs\2025-10-24T06_34_26_297Z-eresolve-report.txt
+npm error A complete log of this run can be found in: C:\Users\nastD\AppData\Local\npm-cache\_logs\2025-10-24T06_34_26_297Z-debug-0.log
