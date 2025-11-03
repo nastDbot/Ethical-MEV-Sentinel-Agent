@@ -8,18 +8,22 @@ The Sentinel Agent is an ethical AI module that protects retail users from malic
 
 ## 🔧 Core Components
 
-### Mempool Watcher
+## Mempool Watcher
+
 Scans for transaction patterns that resemble MEV attack setups in real-time with <100ms response times.
 
-### Slippage Sentinel  
+## Slippage Sentinel  
+
 Flags transactions with excessive slippage targeting retail users with configurable sensitivity thresholds.
 
-### Intervention Logic
+## Intervention Logic
+
 - **Counter-Bundle Submission**: Neutralize attacker profit without disrupting victim transactions
 - **Real-time Alerts**: On-chain signals or off-chain webhooks to users/protocols
 - **Reputation Scoring**: Track repeat offenders for prioritized defense
 
-### Transparency Logger
+## Transparency Logger
+
 Records all flagged events and actions taken for public review and audit trails.
 
 ## 🧩 Modular Architecture
@@ -49,16 +53,19 @@ onEthicalActionTaken(action: Action) // Intervention logging and broadcasting
 ## 📊 MEV Attack Coverage
 
 ### Sandwich Attacks
+
 - Buy → Victim → Sell pattern detection
 - Cross-DEX sandwich protection
 - Multi-block attack mitigation
 
 ### Front-Running Protection
+
 - High-gas transaction anomaly detection
 - Bundle competition strategies
 - Gas price optimization
 
 ### Arbitrage Redistribution
+
 - Toxic arbitrage identification
 - Profit redistribution to victims
 - Market efficiency preservation
@@ -74,12 +81,14 @@ onEthicalActionTaken(action: Action) // Intervention logging and broadcasting
 ## 🏗️ Development Setup
 
 ### Prerequisites
+
 - Node.js 16+ with npm
 - Hardhat v2.26.3 (use `--legacy-peer-deps` for installations)
 - Ethereum node access (Alchemy/Infura)
 - Flashbots Relay access
 
 ### Quick Start
+
 ```bash
 # Install dependencies
 npm install --legacy-peer-deps
@@ -95,6 +104,7 @@ npm run deploy:testnet
 ```
 
 ### Known Issues
+
 - Hardhat version conflicts (v2.26.3 vs v3.0.7 peer dependency)
 - Use `--legacy-peer-deps` flag for npm installations when encountering ERESOLVE errors
 
@@ -111,6 +121,7 @@ npm run deploy:testnet
 We welcome contributions that align with our ethical AI principles. Please see our [Copilot Instructions](.github/copilot-instructions.md) for detailed development guidelines.
 
 ### Focus Areas
+
 - Advanced counter-bundle implementation strategies
 - Cross-chain MEV detection and protection
 - User autonomy and empowerment mechanisms
@@ -136,3 +147,14 @@ Our project uses a systematic emoji convention for clear operational monitoring:
 ---
 
 **Protecting retail users while preserving market fairness through ethical AI** 🛡️
+
+## Ignored Files
+
+.env
+.env.local
+
+## MEV Bot-Specific Files
+
+private-keys/
+*.key
+*.pem
